@@ -2,7 +2,7 @@ This plugin adds Praxis as a provider in Paseo. Praxis is a coding agent that ru
 
 ## Setup
 
-Paseo 0.21.5 or later is required. Install Praxis 0.4 on the daemon machine, with `praxis` on the PATH of the Paseo daemon and a model account configured. The plugin is not on npm: clone the repository and install it from the local path with `paseo plugin install`. Whether the plugin loads is up to you.
+Paseo 0.21.5 or later is required. Install Praxis 0.4 on the daemon machine, with `praxis` on the PATH of the Paseo daemon and a model account configured. The plugin is not on npm: install it from GitHub with `paseo plugin install git:nerdneilsfield/paseo-praxis --ref v0.1.0`, or from a local clone by path. Whether the plugin loads is up to you.
 
 To use another binary path, or to run Praxis against a remote machine, override the provider launch in the Paseo `config.json` under `agents.providers.praxis`: `command` replaces the launch command (for example `["/opt/praxis/praxis", "acp", "--remote", "host"]`) and `env` sets variables such as `PRAXIS_REMOTE`. The plugin has no settings of its own.
 

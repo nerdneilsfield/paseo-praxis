@@ -6,10 +6,10 @@
 
 要求：Paseo 0.21.5 或更高，并已开启插件功能（`pluginsEnabled`）；Paseo daemon 所在机器的 PATH 里有 Praxis 0.4，并已配置好模型账户。
 
-这个插件没有发布到 npm。先把仓库克隆到本地，再按本地路径安装：
+这个插件没有发布到 npm，直接从 GitHub 安装（`--ref` 选版本标签），也可以从本地克隆的目录安装：
 
 ```bash
-git clone https://github.com/nerdneilsfield/paseo-praxis.git
+paseo plugin install git:nerdneilsfield/paseo-praxis --ref v0.1.0
 paseo plugin install /path/to/paseo-praxis
 ```
 
