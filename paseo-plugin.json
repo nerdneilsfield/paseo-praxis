@@ -1,0 +1,8 @@
+{
+  "id": "paseo-praxis",
+  "name": "Praxis",
+  "description": "Run the Praxis coding agent as a Paseo provider over ACP",
+  "requirements": {
+    "paseo": ">=0.21.5"
+  }
+}
